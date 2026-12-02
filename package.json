@@ -1,6 +1,6 @@
 {
   "name": "tf-skills",
-  "version": "1.0.1796246746",
+  "version": "1.0.1796247645",
   "description": "Instalador das tf-skills (conteúdo cifrado, exige senha)",
   "type": "module",
   "bin": {
